@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-hero-wine.svg" width="100%" alt="Sasha Nicolás Oyanadel Dreckmann — Ciencia de Datos, Finanzas e Inteligencia Artificial" />
+  <img src="./assets/profile-crimson-20261215.svg" width="100%" alt="Sasha Nicolás Oyanadel Dreckmann — Ciencia de Datos, Finanzas e Inteligencia Artificial" />
 </p>
 
 <p align="center">
@@ -12,13 +12,13 @@
 
 <br />
 
-## Perfil
+## Perfil profesional
 
-Estudiante del programa de doble titulación en **Ingeniería Civil Industrial y Magíster en Ciencia de Datos de la Universidad de Chile**, con tesis entregada para optar al título profesional y al grado de magíster.
+**Ingeniero Civil Industrial y Magíster en Ciencia de Datos por la Universidad de Chile.**
 
 Mi trabajo se sitúa en la intersección de la **modelación estadística, las finanzas y la inteligencia artificial aplicada**. Me interesa traducir problemas complejos en sistemas comprensibles y trazables, con atención a la calidad de la evidencia, los supuestos de los modelos y sus límites de uso.
 
-Mi tesis aborda la asistencia financiera en el contexto chileno mediante modelos de lenguaje, análisis de datos y trazabilidad normativa.
+Mi trabajo de tesis abordó la asistencia financiera en el contexto chileno mediante modelos de lenguaje, análisis de datos y trazabilidad normativa.
 
 ---
 
@@ -63,8 +63,8 @@ Flujo de machine learning para pronóstico de demanda en el sector de bebidas. R
 ## Formación
 
 **Universidad de Chile**  
-Programa de doble titulación en Ingeniería Civil Industrial y Magíster en Ciencia de Datos.  
-Tesis entregada para optar al título profesional y al grado de magíster.
+Ingeniero Civil Industrial.  
+Magíster en Ciencia de Datos.
 
 **Greentech**  
 Diplomado en Consultoría en IA, Automatizaciones y Agentes IA.

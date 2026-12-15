@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-crimson-20261215.svg?v=0d9f3491" width="100%" alt="Sasha Nicolás Oyanadel Dreckmann — Ciencia de Datos, Finanzas e Inteligencia Artificial" />
+  <img src="./assets/profile-name-single-line.svg" width="100%" alt="Sasha Nicolás Oyanadel Dreckmann — Ciencia de Datos, Finanzas e Inteligencia Artificial" />
 </p>
 
 <p align="center">

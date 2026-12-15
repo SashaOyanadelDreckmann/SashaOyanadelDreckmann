@@ -1,120 +1,95 @@
 <p align="center">
-  <img src="./assets/profile-hero-wine.svg?v=20260903-blue" width="100%" alt="Sasha Nicolás Oyanadel Dreckmann — Ciencia de Datos, Finanzas e Inteligencia Artificial" />
+  <img src="./assets/profile-hero-wine.svg" width="100%" alt="Sasha Nicolás Oyanadel Dreckmann — Ciencia de Datos, Finanzas e Inteligencia Artificial" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sashaoyanadeldreckmann"><strong>LinkedIn</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:sasha.oyanadel@ug.uchile.cl"><strong>Email</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  Santiago, Chile
+  <a href="https://www.linkedin.com/in/sashaoyanadeldreckmann">LinkedIn</a>
+  &nbsp; · &nbsp;
+  <a href="mailto:sasha.oyanadel@ug.uchile.cl">Contacto</a>
+  &nbsp; · &nbsp;
+  <a href="#proyectos-seleccionados">Proyectos seleccionados</a>
 </p>
-
----
-
-## Perfil
-
-Estudiante del programa de doble titulación en **Ingeniería Civil Industrial y Magíster en Ciencia de Datos** de la Universidad de Chile, con tesis entregada para optar al título profesional y al grado de magíster.
-
-Me especializo en la intersección entre **estadística, finanzas e inteligencia artificial**. Me interesa construir sistemas que conviertan información compleja en decisiones comprensibles, trazables y responsables, especialmente cuando operan bajo marcos regulatorios exigentes.
-
-> Mi tesis explora esa pregunta en el sistema financiero chileno: cómo integrar evidencia personal, normativa y modelos de lenguaje sin confundir apoyo informacional con asesoría financiera vinculante.
-
-## Proyectos relevantes
-
-### 01 — [Financial Intelligence for Chile](https://github.com/SashaOyanadelDreckmann/financial-intelligence-chile)
-
-**Tesis de doble titulación.** Diseñé, implementé y desplegué una aplicación web que simula principios de la **Ley Fintech 21.521** y del **Sistema de Finanzas Abiertas**, sin operar como prestador regulado. Integra cartolas, presupuesto, normativa chilena e indicadores de mercado con consentimiento, pseudonimización y trazabilidad de fuentes CMF/BCN.
-
-`TypeScript` `Next.js` `Fastify` `PostgreSQL` `LLMs` `RAG` `ReAct` `MCP`
-
-### 02 — [SodAI Drinks · Pronóstico de demanda](https://github.com/SashaOyanadelDreckmann/demand-forecasting-mlops)
-
-Pipeline end-to-end para pronóstico semanal de demanda: experimentación, optimización, explicabilidad y despliegue de una interfaz de análisis.
-
-`Python` `Series de tiempo` `Airflow` `MLflow` `Optuna` `SHAP` `FastAPI` `Docker`
-
-### 03 — [LLM Customer-Service Agent](https://github.com/SashaOyanadelDreckmann/llm-customer-service-agent)
-
-Prototipo de automatización conversacional para servicio al cliente, enfocado en diseño de flujos, respuestas asistidas e integración con operación.
-
-`Python` `LLMs` `Conversational AI` `Automatización` `Service Design`
-
-## Formación
-
-- **Universidad de Chile** — Programa de doble titulación en Ingeniería Civil Industrial y Magíster en Ciencia de Datos.
-- **Greentech** — Diplomado en Consultoría en IA, Automatizaciones y Agentes IA.
-
-## En qué estoy trabajando
-
-- Sistemas de IA aplicados a decisiones financieras.
-- Finanzas abiertas, consentimiento y trazabilidad de datos.
-- Modelación estadística y productos analíticos desplegables.
-- Optimización de portafolios y evaluación de riesgo bajo el marco chileno.
-
-## Competencias
-
-<div align="center">
-
-<sub><strong>CORE STACK</strong></sub>
-
-<br /><br />
-
-<img src="https://skillicons.dev/icons?i=python,r,postgres,ts,nextjs,nodejs,docker,fastapi,github" alt="Python, R, PostgreSQL, TypeScript, Next.js, Node.js, Docker, FastAPI y GitHub" />
-
-</div>
 
 <br />
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <sub><strong>DATOS Y MODELACIÓN ESTADÍSTICA</strong></sub>
-      <br /><br />
-      <img src="https://img.shields.io/badge/Pandas-171717?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-      <img src="https://img.shields.io/badge/NumPy-171717?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-      <img src="https://img.shields.io/badge/scikit--learn-171717?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-      <br />
-      <sub>Series de tiempo · inferencia estadística · clasificación · optimización · Monte Carlo</sub>
-    </td>
-    <td width="50%" valign="top">
-      <sub><strong>INTELIGENCIA ARTIFICIAL Y DESPLIEGUE</strong></sub>
-      <br /><br />
-      <img src="https://img.shields.io/badge/LLMs-171717?style=flat-square&logo=openai&logoColor=white" alt="LLMs" />
-      <img src="https://img.shields.io/badge/Airflow-171717?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow" />
-      <img src="https://img.shields.io/badge/MLflow-171717?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow" />
-      <br />
-      <sub>RAG · ReAct · MCP · APIs · experimentación · trazabilidad · despliegue</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub><strong>FINANZAS Y MARCOS REGULATORIOS</strong></sub>
-      <br /><br />
-      <img src="https://img.shields.io/badge/Excel-171717?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
-      <img src="https://img.shields.io/badge/Power_BI-171717?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI" />
-      <img src="https://img.shields.io/badge/CMF-6F1D35?style=flat-square" alt="CMF" />
-      <br />
-      <sub>Ley Fintech 21.521 · SFA · portafolios · riesgo · Solver · curvas · derivados</sub>
-    </td>
-    <td width="50%" valign="top">
-      <sub><strong>PRODUCTO, CONSULTORÍA Y EJECUCIÓN</strong></sub>
-      <br /><br />
-      <img src="https://img.shields.io/badge/GitHub-171717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-      <img src="https://img.shields.io/badge/Agile-6F1D35?style=flat-square" alt="Agile" />
-      <img src="https://img.shields.io/badge/Product-6F1D35?style=flat-square" alt="Product" />
-      <br />
-      <sub>Estructuración de problemas · discovery · arquitectura de producto · documentación ejecutiva</sub>
-    </td>
-  </tr>
-</table>
+## Perfil
+
+Estudiante del programa de doble titulación en **Ingeniería Civil Industrial y Magíster en Ciencia de Datos de la Universidad de Chile**, con tesis entregada para optar al título profesional y al grado de magíster.
+
+Mi trabajo se sitúa en la intersección de la **modelación estadística, las finanzas y la inteligencia artificial aplicada**. Me interesa traducir problemas complejos en sistemas comprensibles y trazables, con atención a la calidad de la evidencia, los supuestos de los modelos y sus límites de uso.
+
+Mi tesis aborda la asistencia financiera en el contexto chileno mediante modelos de lenguaje, análisis de datos y trazabilidad normativa.
 
 ---
 
-<div align="center">
+## Proyectos seleccionados
 
-**Datos convertidos en sistemas. Sistemas convertidos en mejores decisiones.**
+### 01 &nbsp; / &nbsp; Inteligencia financiera aplicada
 
-[Conversemos en LinkedIn](https://www.linkedin.com/in/sashaoyanadeldreckmann) · [Escríbeme](mailto:sasha.oyanadel@ug.uchile.cl)
+**[Financial Intelligence for Chile](https://github.com/SashaOyanadelDreckmann/financial-intelligence-chile)**  
+*Tesis de doble titulación · Universidad de Chile*
 
-</div>
+Prototipo de investigación que integra asistencia conversacional, análisis de información financiera y recuperación de evidencia normativa. Explora principios de la Ley Fintech y del Sistema de Finanzas Abiertas en Chile, con énfasis en consentimiento y trazabilidad.
+
+**Enfoque:** arquitectura de producto, integración de LLMs y documentación de fuentes.  
+**Tecnologías:** TypeScript · Next.js · Fastify · PostgreSQL · RAG · MCP
+
+<sub>Prototipo académico; no presta asesoría financiera regulada ni ejecuta transacciones.</sub>
+
+### 02 &nbsp; / &nbsp; Riesgo y evaluación de modelos
+
+**[Applied Risk & Machine Learning](https://github.com/SashaOyanadelDreckmann/applied-risk-ml-portfolio)**  
+*Casos reproducibles · Riesgo de mercado, crédito y aprendizaje automático*
+
+Portafolio de ejercicios con separación entre entrenamiento y prueba, comparación con modelos de referencia y publicación de resultados. Incluye clasificación crediticia, evaluación de VaR y Expected Shortfall, y sensibilidad de bonos a tasas de interés.
+
+**Enfoque:** validación, reproducibilidad y comunicación de limitaciones.  
+**Métodos:** regresión logística · calibración · Random Forest · backtesting · duración y convexidad
+
+<sub>Casos educativos preparados con asistencia de IA; no representan experiencia bancaria ni modelos validados para producción.</sub>
+
+### 03 &nbsp; / &nbsp; Pronóstico de demanda y MLOps
+
+**[SodAI Drinks — Demand Forecasting](https://github.com/SashaOyanadelDreckmann/demand-forecasting-mlops)**  
+*Proyecto académico · Del análisis exploratorio al despliegue*
+
+Flujo de machine learning para pronóstico de demanda en el sector de bebidas. Reúne exploración, selección de modelos, optimización de hiperparámetros, explicabilidad y componentes orientados al despliegue.
+
+**Enfoque:** experimentación reproducible y ciclo de vida de modelos.  
+**Tecnologías:** Python · Optuna · SHAP · Airflow · MLflow · FastAPI · Docker
+
+---
+
+## Formación
+
+**Universidad de Chile**  
+Programa de doble titulación en Ingeniería Civil Industrial y Magíster en Ciencia de Datos.  
+Tesis entregada para optar al título profesional y al grado de magíster.
+
+**Greentech**  
+Diplomado en Consultoría en IA, Automatizaciones y Agentes IA.
+
+## Áreas de trabajo
+
+| Área | Herramientas y métodos |
+| :--- | :--- |
+| **Modelación y análisis** | Python, R, SQL, pandas, NumPy, scikit-learn; series de tiempo, inferencia y optimización. |
+| **Inteligencia artificial** | LLMs, RAG, ReAct y MCP; recuperación de evidencia y automatización conversacional. |
+| **Ingeniería y MLOps** | TypeScript, Next.js, FastAPI, PostgreSQL, Docker, Airflow y MLflow. |
+| **Finanzas cuantitativas** | Riesgo, portafolios, simulación Monte Carlo y sensibilidad de instrumentos. |
+
+## Criterios de trabajo
+
+- **Evidencia:** distinguir resultados observados, supuestos e interpretación.
+- **Reproducibilidad:** documentar datos, métodos y condiciones de ejecución.
+- **Trazabilidad:** conectar las salidas de un sistema con sus fuentes y decisiones de diseño.
+- **Alcance:** comunicar qué permite concluir un modelo y qué queda fuera de su validación.
+
+---
+
+<p align="center">
+  <strong>Contacto profesional</strong><br />
+  <a href="mailto:sasha.oyanadel@ug.uchile.cl">sasha.oyanadel@ug.uchile.cl</a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/sashaoyanadeldreckmann">LinkedIn</a>
+</p>
